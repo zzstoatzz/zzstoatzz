@@ -8,6 +8,13 @@ oss maintainer and maker of tools @ [prefect](https://github.com/prefecthq/prefe
 - presenting ai with data to [make better choices](https://bsky.app/profile/zzstoatzz.io/post/3mg3pusyrs22s)
 - building and maintaining tools that help me do that: [`fastmcp`](https://github.com/jlowin/fastmcp), or [`pub-search`](https://pub-search.waow.tech)
 
+### some things i've made
+
+- [typeahead](https://typeahead.waow.tech) — community actor search for ATProto, used by 500+ apps ([source](https://tangled.org/zzstoatzz.io/typeahead))
+- [zds](https://tangled.org/zat.dev/zds) — an ATProto PDS, and [zat](https://tangled.org/zat.dev/zat) — Zig building blocks for ATProto
+- [pub-search](https://pub-search.waow.tech) — search publications on ATProto, and [at-me](https://tangled.org/zzstoatzz.io/at-me) — an interactive intro to open social
+- [plyr.fm](https://plyr.fm) — audio streaming, and [find-bufo](https://find-bufo.com) — fuzzy find bufos
+- more on [tangled](https://tangled.org/zzstoatzz.io)
 
 <details>
   <summary>my background</summary>
